@@ -46,6 +46,19 @@ Forgey turns a single natural-language prompt into a working React + Tailwind ap
 - **Pick up where you left off** — each app is saved as a project with its full chat history.
 - **Fair usage** — one credit per generation, 10 free credits to start, and no credit used if a generation fails.
 
+## Why use Forgey?
+
+| Without Forgey | With Forgey |
+|---|---|
+| Install Node, create a project, set up Tailwind before writing a line of UI | Type one sentence and the app is running in your browser |
+| Hours to get a first prototype on screen | A working prototype in about a minute |
+| Search npm and hope a package still exists | Packages are checked against the npm registry automatically |
+| Copy error messages into a search engine | Send the preview error to the AI and get a fix in one click |
+| Rebuild a design by hand from a screenshot | Attach the screenshot and get matching code |
+| Code generators that hide or lock the output | Every file is visible, editable and downloadable as a `.zip` |
+
+**In short:** Forgey saves setup time, shortens the path from idea to working app, and leaves you with real code you fully own — useful whether you're a developer prototyping, a designer testing an idea, or a learner exploring React.
+
 ## How to use
 
 1. **Sign in** — open [forgey.vercel.app](https://forgey.vercel.app) and click **Sign in** (new accounts get 10 free credits).
